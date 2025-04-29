@@ -31,7 +31,6 @@ build/
 !**/src/test/**/build/
 
 ### VS Code ###
-.vscode/
 =======
 # Compiled class file
 *.class
@@ -58,3 +57,5 @@ build/
 hs_err_pid*
 replay_pid*
 >>>>>>> dcbe116079b3717b19ef87467d6d4b0485a5478c
+config.bat
+node_modules
